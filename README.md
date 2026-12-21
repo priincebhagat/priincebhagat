@@ -11,16 +11,17 @@ My main interest is cybersecurity — I want to understand how systems work, how
 
 ---
 
+---
+
 ### A bit about my repos
 
 **pythonprogramming** - where I push my Python practice problems as I learn. Nothing fancy, just consistent work.
 
-**Networking-Scanning-Using-Nmap** - exploring network scanning concepts with Nmap.
+**Networking-Scanning-Using-Nmap** - a hands-on project documenting Nmap scanning techniques, from host discovery through vulnerability detection, with real lab output from Kali Linux and Metasploitable.
 
 ### Where I want to go
 
 Cybersecurity is the goal. I'm taking it step by step — get solid at programming first, then move into networking and security concepts.
-
 ---
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priincebhagat&show_icons=true&theme=default&hide_border=true)
