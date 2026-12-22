@@ -1,6 +1,6 @@
 # Hey, I'm Prince 👋
 
-3rd year BSc IT student from Palghar, currently learning to code and figuring out my path in tech. I got into programming recently and have been enjoying it more than I expected.
+3rd year BSc IT student, currently learning to code and figuring out my path in tech. I got into programming recently and have been enjoying it more than I expected.
 
 My main interest is cybersecurity — I want to understand how systems work, how they break, and how to protect them. Still early in that journey but it's the direction I'm heading.
 
