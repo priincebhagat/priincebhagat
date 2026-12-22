@@ -23,5 +23,3 @@ My main interest is cybersecurity — I want to understand how systems work, how
 
 Cybersecurity is the goal. I'm taking it step by step — get solid at programming first, then move into networking and security concepts.
 ---
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priincebhagat&show_icons=true&theme=default&hide_border=true)
